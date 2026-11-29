@@ -2,16 +2,20 @@
 title: 'Space Brothers: A Collector''s Guide to the Manga & Anime'
 description: Explore 'Space Brothers,' the acclaimed manga and anime following two brothers' journey to become astronauts, celebrated for its realism and emotional depth.
 pubDate: '2026-08-19'
-heroImage: https://ebook-assets.dmm.com/digital/e-book/b900alds02858/b900alds02858pl.jpg
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5085/9784065105085_1_11.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic
 sidebarProducts:
 - title: 'Space Brothers (Uchuu Kyoudai) Manga (Complete 46 Vols / Digital EN)'
   url: https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DSpace%2520Brothers%2520Manga%26language%3Den_US
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b900alds02858/b900alds02858pl.jpg
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5085/9784065105085_1_11.jpg?_ex=600x600
   microCopy: View on Amazon Japan
+- title: 'Space Brothers Vol. 32 Japanese Edition (Rakuten Books)'
+  url: 'https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F15182038%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F18828889%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+  imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5085/9784065105085_1_11.jpg?_ex=600x600'
+  microCopy: 'View on Rakuten'
 heroImages:
-- https://ebook-assets.dmm.com/digital/e-book/b900alds02858/b900alds02858pl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5085/9784065105085_1_11.jpg?_ex=600x600
 ---
 > 💡 **Disclosure**: This article contains affiliate links via Moshimo Affiliate (Amazon.co.jp) and Rakuten Affiliate. We may earn a commission on qualifying purchases at no additional cost to you.
 
@@ -24,7 +28,7 @@ Collectors and critics note that countless narratives about reaching for the imp
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://ebook-assets.dmm.com/digital/e-book/b900alds02858/b900alds02858pl.jpg" alt="Space Brothers (Uchuu Kyoudai) Manga" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5085/9784065105085_1_11.jpg?_ex=600x600" alt="Space Brothers (Uchuu Kyoudai) Manga" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #f1f5f9; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">👑 Collector's Choice</span><span style="color: #64748b; font-size: 0.75rem;">Manga (Digital EN & Japanese Tankobon, 46 Vols)</span></div>

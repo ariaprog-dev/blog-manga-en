@@ -2,13 +2,13 @@
 title: 'Ergo Proxy: A Philosophical Dive into Anime''s Dystopian Masterpiece'
 description: 'Dive into Ergo Proxy, a cyberpunk anime masterpiece exploring identity, existential philosophy, and Blu-ray collector editions.'
 pubDate: '2026-08-20'
-heroImage: https://pics.dmm.com/mono/movie/animation/n_605gnxa1277/n_605gnxa1277pl.jpg
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2496/4988102702496.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: anime
 sidebarProducts:
 - title: Ergo Proxy Blu-ray BOX (Special Price Edition, GNXA-1277)
   url: https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DErgo%2520Proxy%2520Blu-ray%2520BOX%26language%3Den_US
-  imageUrl: https://pics.dmm.com/mono/movie/animation/n_605gnxa1277/n_605gnxa1277pl.jpg
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2496/4988102702496.jpg?_ex=600x600
   microCopy: View on Amazon Japan
 - title: Ergo Proxy Blu-ray BOX (Special Price Edition, GNXA-1277)
   url: https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F15507252%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F19162367%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
@@ -25,7 +25,7 @@ Released in 2006, *Ergo Proxy* didn't just push the boundaries of animation; it 
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://pics.dmm.com/mono/movie/animation/n_605gnxa1277/n_605gnxa1277pl.jpg" alt="Ergo Proxy" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2496/4988102702496.jpg?_ex=600x600" alt="Ergo Proxy" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #f1f5f9; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">👑 Collector's Choice</span><span style="color: #64748b; font-size: 0.75rem;">Complete Series Blu-ray BOX (4 Discs)</span></div>

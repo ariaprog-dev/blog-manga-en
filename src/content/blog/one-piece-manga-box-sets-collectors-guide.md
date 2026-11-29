@@ -2,15 +2,15 @@
 title: 'One Piece Manga Box Sets: Collector''s Guide to Oda''s Saga'
 description: Explore One Piece Manga Box Sets, comparing physical collector's editions with digital. Get essential international buying advice for this epic series.
 pubDate: '2026-10-16'
-heroImage: https://ebook-assets.dmm.com/digital/e-book/b950yshes32615/b950yshes32615pl.jpg
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6301/9784088826301.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic
 heroImages:
-- https://ebook-assets.dmm.com/digital/e-book/b950yshes32615/b950yshes32615pl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6301/9784088826301.jpg?_ex=600x600
 sidebarProducts:
 - title: One Piece Manga Box Sets (VIZ Media Complete Collections)
   url: https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DOne%2520Piece%2520Box%2520Set%26language%3Den_US
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b950yshes32615/b950yshes32615pl.jpg
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6301/9784088826301.jpg?_ex=600x600
   microCopy: View on Amazon Japan
 - title: 'One Piece Japanese EP7 Box Set: Fish-Man Island (Vols. 62-70, 9 Books)'
   url: https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16675199%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20309072%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
@@ -25,7 +25,7 @@ For nearly three decades, Eiichiro Oda's *One Piece* has sailed the high seas of
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://ebook-assets.dmm.com/digital/e-book/b950yshes32615/b950yshes32615pl.jpg" alt="One Piece Box Set" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6301/9784088826301.jpg?_ex=600x600" alt="One Piece Box Set" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #f1f5f9; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">👑 Collector's Choice</span><span style="color: #64748b; font-size: 0.75rem;">Manga Box Sets (20–24 Vols EN / EP Boxes JP)</span></div>

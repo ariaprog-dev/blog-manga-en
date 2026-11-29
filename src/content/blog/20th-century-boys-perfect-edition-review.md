@@ -5,15 +5,19 @@ description: 'In-depth collector review of Naoki Urasawa’s 20th Century Boys: 
   conspiracy, A5 oversized print quality, color page restorations, timeline guide,
   and edition comparison.'
 pubDate: '2026-08-20'
-heroImage: https://ebook-assets.dmm.com/digital/e-book/b600asgk08618/b600asgk08618pl.jpg
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3017/2000010693017.jpg?_ex=600x600
 genre: Mystery & Suspense
 mediaType: comic
 featured: true
 sidebarProducts:
 - title: '20th Century Boys: The Perfect Edition (Vol. 1, VIZ Media Paperback)'
   url: https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=4062&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D20th%2BCentury%2BBoys%2BPerfect%2BEdition%26language%3Den_US
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600asgk08618/b600asgk08618pl.jpg
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3017/2000010693017.jpg?_ex=600x600
   microCopy: View on Amazon Japan
+- title: '20th Century Boys Perfect Edition (Digital - Rakuten Kobo)'
+  url: 'https://hb.afl.rakuten.co.jp/hgc/g00reb41.ve2q58c2.g00reb41.ve2q61ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenkobo-ebooks%2F6040fe27968f39078969b1301ca2969c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenkobo-ebooks%2Fi%2F20735963%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+  imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3017/2000010693017.jpg?_ex=600x600'
+  microCopy: 'View on Rakuten'
 faq:
 - question: What is the difference between the Perfect Edition and the original 22-volume
     single release?
@@ -37,7 +41,7 @@ faq:
     aging and facial designs make each era immediately recognizable once readers settle
     into the mystery.
 heroImages:
-- https://ebook-assets.dmm.com/digital/e-book/b600asgk08618/b600asgk08618pl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3017/2000010693017.jpg?_ex=600x600
 ---
 > 💡 **Disclosure**: This article contains affiliate links via Moshimo Affiliate (Amazon.co.jp) and Rakuten Affiliate. We may earn a commission on qualifying purchases at no additional cost to you.
 
@@ -54,7 +58,7 @@ With VIZ Media’s release of **20th Century Boys: The Perfect Edition**, intern
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://ebook-assets.dmm.com/digital/e-book/b600asgk08618/b600asgk08618pl.jpg" alt="20th Century Boys: The Perfect Edition" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3017/2000010693017.jpg?_ex=600x600" alt="20th Century Boys: The Perfect Edition" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #f1f5f9; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">👑 Collector's Choice</span><span style="color: #64748b; font-size: 0.75rem;">Oversized Trade Paperback (VIZ Media)</span></div>

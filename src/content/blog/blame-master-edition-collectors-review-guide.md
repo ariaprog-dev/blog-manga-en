@@ -2,14 +2,18 @@
 title: 'BLAME! Master Edition: Nihei''s Sci-Fi Epic for Collectors'
 description: An in-depth review of BLAME! Master Edition. Explore Tsutomu Nihei's sci-fi epic, comparing oversized paperback omnibuses to instant Kindle access for global collectors.
 pubDate: '2026-09-16'
-heroImage: https://ebook-assets.dmm.com/digital/e-book/b900kkds00194/b900kkds00194pl.jpg
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2153/2000003002153.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic
 sidebarProducts:
 - title: BLAME! Master Edition Vol. 1 (Tsutomu Nihei)
   url: https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DBLAME%2521%2520Master%2520Edition%2520Tsutomu%2520Nihei%26language%3Den_US
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b900kkds00194/b900kkds00194pl.jpg
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2153/2000003002153.jpg?_ex=600x600
   microCopy: View on Amazon Japan
+- title: 'BLAME! New Edition Vol. 1 (Rakuten Kobo)'
+  url: 'https://hb.afl.rakuten.co.jp/hgc/g00reb41.ve2q58c2.g00reb41.ve2q61ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenkobo-ebooks%2F3ba8cb16e6893d21adb86473ee2d14c4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenkobo-ebooks%2Fi%2F14339072%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+  imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2153/2000003002153.jpg?_ex=600x600'
+  microCopy: 'View on Rakuten'
 faq:
 - question: What makes the Master Edition different from the original release?
   answer: The BLAME! Master Edition features an oversized format, premium paper stock, and high-fidelity reproductions of Tsutomu Nihei's original intricate artwork, making it the definitive collector's edition.
@@ -18,7 +22,7 @@ faq:
 - question: Where can international collectors buy the physical edition?
   answer: Global collectors can purchase physical English Master Editions and original Japanese volumes with reliable international shipping via Amazon Japan and Rakuten Japan. Digital editions are widely available via Kindle.
 heroImages:
-- https://ebook-assets.dmm.com/digital/e-book/b900kkds00194/b900kkds00194pl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2153/2000003002153.jpg?_ex=600x600
 ---
 > 💡 **Disclosure**: This article contains affiliate links via Moshimo Affiliate (Amazon.co.jp) and Rakuten Affiliate. We may earn a commission on qualifying purchases at no additional cost to you.
 
@@ -29,7 +33,7 @@ This isn't just a reprint; it's a re-envisioning, an homage to one of the most u
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://ebook-assets.dmm.com/digital/e-book/b900kkds00194/b900kkds00194pl.jpg" alt="BLAME Master" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2153/2000003002153.jpg?_ex=600x600" alt="BLAME Master" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #f1f5f9; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">👑 Collector's Choice</span><span style="color: #64748b; font-size: 0.75rem;">Oversized Paperback (6 Vols)</span></div>

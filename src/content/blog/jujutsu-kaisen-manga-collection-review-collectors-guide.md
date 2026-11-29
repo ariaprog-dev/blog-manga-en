@@ -2,13 +2,13 @@
 title: 'Jujutsu Kaisen Manga: Collector''s Guide to Editions & Buying'
 description: A comprehensive guide to collecting Jujutsu Kaisen manga, comparing physical volumes, box sets, and digital editions for international fans.
 pubDate: '2026-09-09'
-heroImage: https://ebook-assets.dmm.com/digital/e-book/b950xshes60848/b950xshes60848pl.jpg
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mck-shop/cabinet/comic/2025/9784088843780-05.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic
 sidebarProducts:
 - title: 'Jujutsu Kaisen, Vol. 9 (English Paperback)'
   url: https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DJujutsu%2520Kaisen%26language%3Den_US
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b950xshes60848/b950xshes60848pl.jpg
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/mck-shop/cabinet/comic/2025/9784088843780-05.jpg?_ex=600x600
   microCopy: View on Amazon Japan
 - title: 'Jujutsu Kaisen, Vol. 9 (English Paperback)'
   url: https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16668217%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20322477%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
@@ -23,7 +23,7 @@ faq:
 - question: What are the key differences between physical and digital Jujutsu Kaisen manga editions?
   answer: Physical editions offer a tactile reading experience, display value, and collectible cover art. Digital editions provide instant access, portability, and space-saving convenience, often with zoom features for detailed artwork, making them ideal for on-the-go reading.
 heroImages:
-- https://ebook-assets.dmm.com/digital/e-book/b950xshes60848/b950xshes60848pl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/mck-shop/cabinet/comic/2025/9784088843780-05.jpg?_ex=600x600
 ---
 > 💡 **Disclosure**: This article contains affiliate links via Moshimo Affiliate (Amazon.co.jp) and Rakuten Affiliate. We may earn a commission on qualifying purchases at no additional cost to you.
 
@@ -34,7 +34,7 @@ This in-depth review and buying guide will navigate the cursed energy-infused wo
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://ebook-assets.dmm.com/digital/e-book/b950xshes60848/b950xshes60848pl.jpg" alt="Jujutsu Kaisen" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/mck-shop/cabinet/comic/2025/9784088843780-05.jpg?_ex=600x600" alt="Jujutsu Kaisen" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #f1f5f9; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">👑 Collector's Choice</span><span style="color: #64748b; font-size: 0.75rem;">Standard Tankobon & Complete Box Set</span></div>
