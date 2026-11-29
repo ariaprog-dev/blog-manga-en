@@ -2,7 +2,7 @@
 title: 'Berserk Deluxe Edition Review: Is Dark Horse''s Hardcover Worth It?'
 description: Is the Berserk Deluxe Edition worth $50? Explore our in-depth review comparing Dark Horse’s 7x10 faux-leather omnibus against standard paperbacks, gutter loss, print quality, and shelf durability.
 pubDate: '2026-08-19'
-heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7913/9781506717913_1_3.jpg?_ex=600x600
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1980/9781506711980_1_3.jpg?_ex=600x600
 genre: Timeless Classics
 featured: true
 featuredOrder: 1
@@ -14,11 +14,11 @@ tags:
 sidebarProducts:
 - title: Berserk Deluxe Edition Volume 1 (Dark Horse)
   url: https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=4062&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DBerserk%2BDeluxe%2BEdition%2BVolume%2B1%2BDark%2BHorse%26language%3Den_US
-  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7913/9781506717913_1_3.jpg?_ex=600x600
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1980/9781506711980_1_3.jpg?_ex=600x600
   microCopy: View on Amazon Japan
-- title: 'Berserk Deluxe Edition Vol. 8 (Rakuten Books)'
-  url: 'https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16863516%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20450553%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
-  imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7913/9781506717913_1_3.jpg?_ex=600x600'
+- title: 'Berserk Deluxe Edition Volume 1 (Rakuten Books)'
+  url: 'https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16061767%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F19783400%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+  imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1980/9781506711980_1_3.jpg?_ex=600x600'
   microCopy: 'View on Rakuten'
 ---
 > 💡 **Disclosure**: This article contains affiliate links via Moshimo Affiliate (Amazon.co.jp) and Rakuten Affiliate. We may earn a commission on qualifying purchases at no additional cost to you.
@@ -36,7 +36,7 @@ Here is an honest, collector-focused breakdown of its build quality, visual fide
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7913/9781506717913_1_3.jpg?_ex=600x600" alt="Berserk" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1980/9781506711980_1_3.jpg?_ex=600x600" alt="Berserk" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #f1f5f9; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">👑 Collector's Choice</span><span style="color: #64748b; font-size: 0.75rem;">Deluxe Leatherette Hardcover</span></div>
