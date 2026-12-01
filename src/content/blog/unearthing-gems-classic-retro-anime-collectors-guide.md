@@ -99,10 +99,10 @@ Mamoru Oshii's *Ghost in the Shell* film is another landmark in anime history. I
 
 | Title                     | Key Focus & Genre                 | Collector's Appeal                                  | Primary Editions & Availability                                          |
 | :------------------------ | :-------------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------- |
-| Akira (1988)              | Cyberpunk, Sci-Fi, Action         | Groundbreaking animation, cultural phenomenon       | 4K UHD Blu-ray, Kodansha Manga Deluxe (Amazon.co.jp)                     |
-| Neon Genesis Evangelion (1995) | Mecha, Psychological Drama        | Deep narrative, immense cultural impact             | Blu-ray Box Sets (GKIDS, Amazon.co.jp), Manga (Amazon.co.jp)             |
-| Cowboy Bebop (1998)       | Space Western, Neo-Noir, Jazz     | Stylish animation, iconic soundtrack, timeless appeal | Blu-ray Sets (Crunchyroll, Amazon.co.jp), Soundtracks (Amazon.co.jp)     |
-| Ghost in the Shell (1995) | Philosophical Cyberpunk, Sci-Fi   | Influential themes, stunning visuals                | 4K UHD Blu-ray (Amazon.co.jp), Manga (Amazon.co.jp)                      |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DAKIRA%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Akira (1988)</a> | Cyberpunk, Sci-Fi, Action | Groundbreaking animation, cultural phenomenon | 4K UHD Blu-ray, Kodansha Manga Deluxe (Amazon.co.jp) |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DNeon%2520Genesis%2520Evangelion%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Neon Genesis Evangelion (1995)</a> | Mecha, Psychological Drama | Deep narrative, immense cultural impact | Blu-ray Box Sets (GKIDS, Amazon.co.jp), Manga (Amazon.co.jp) |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DCowboy%2520Bebop%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Cowboy Bebop (1998)</a> | Space Western, Neo-Noir, Jazz | Stylish animation, iconic soundtrack, timeless appeal | Blu-ray Sets (Crunchyroll, Amazon.co.jp), Soundtracks (Amazon.co.jp) |
+| [Ghost in the Shell (1995)](/blog/best-classic-90s-anime-movies-collectors-guide/) | Philosophical Cyberpunk, Sci-Fi | Influential themes, stunning visuals | 4K UHD Blu-ray (Amazon.co.jp), Manga (Amazon.co.jp) |
 
 ## Navigating the Collector's Market: Physical vs. Digital
 

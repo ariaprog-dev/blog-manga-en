@@ -82,7 +82,7 @@ A crucial clarification before searching online: **VIZ Media's *Monster* is stri
 
 ## Edition Comparison: English Print Perfect Edition vs. Japanese Releases
 
-| Feature           | Monster: The Perfect Edition (VIZ Media EN) | Monster Kanzenban (Japanese Print & Digital) |
+| Feature | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DMonster%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Monster: The Perfect Edition (VIZ Media EN)</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DMonster%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Monster Kanzenban (Japanese Print & Digital)</a> |
 | :---------------- | :------------------------------------------ | :------------------------------------------- |
 | Format            | 9 Oversized Trade Paperbacks (French flaps) | 9 Japanese *Kanzenban* softcovers (or JP digital e-books) |
 | Physical Dimensions | Approx. 5.75 x 8.25 inches (14.6 x 21.0 cm) | Japanese B6 / A5-scale *Kanzenban* editions |

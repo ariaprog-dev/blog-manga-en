@@ -83,7 +83,7 @@ For international manga collectors, the choice between a premium physical editio
 
 **Key Takeaway for Readers:** For *Abara*, the physical Deluxe Edition is paramount for experiencing Nihei's art as intended, while digital offers instant access and portability, but compromises on visual impact.
 
-| Feature                 | Abara: Deluxe Edition Hardcover (Viz Media) | Abara English Digital Edition |
+| Feature | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DABARA%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Abara: Deluxe Edition Hardcover (Viz Media)</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DABARA%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Abara English Digital Edition</a> |
 | :---------------------- | :------------------------------------------ | :--------------------------- |
 | **Format**              | Oversized Hardcover                         | Digital E-Book               |
 | **Art Immersion**       | Superior (large format, high-quality print) | Good (device dependent, smaller) |

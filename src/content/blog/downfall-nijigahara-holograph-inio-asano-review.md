@@ -115,8 +115,8 @@ His meticulous art, which blends hyperrealism with a keen eye for the psychologi
 
 | Title | English Publisher | Physical Format | Digital Availability | Focus |
 |:------|:------------------|:------------------|:----------------------|:------|
-| *Downfall* | VIZ Media | Single softcover volume | Kindle & VIZ digital platforms | Realistic drama, manga industry, existential crisis |
-| *Nijigahara Holograph* | Fantagraphics Books | Single hardcover (~7" x 9.5") | Print hardcover primary (digital library availability varies) | Non-linear trauma-drama, butterfly symbolism, childhood wounds |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%252ADownfall%252A%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">*Downfall*</a> | VIZ Media | Single softcover volume | Kindle & VIZ digital platforms | Realistic drama, manga industry, existential crisis |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%252ANijigahara%2520Holograph%252A%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">*Nijigahara Holograph*</a> | Fantagraphics Books | Single hardcover (~7" x 9.5") | Print hardcover primary (digital library availability varies) | Non-linear trauma-drama, butterfly symbolism, childhood wounds |
 
 ### General Buyer's Guide: Physical vs. Digital for Asano's Works
 

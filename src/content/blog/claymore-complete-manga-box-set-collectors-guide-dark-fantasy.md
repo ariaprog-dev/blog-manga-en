@@ -89,7 +89,7 @@ The *Claymore Complete Manga Box Set* is a definitive statement piece for any da
 
 ## Edition Comparison: Physical Box Set vs. Digital Kindle
 
-| Feature           | Claymore Complete Manga Box Set (Physical)                               | Claymore Digital Editions (Kindle)                                       |
+| Feature | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DClaymore%2520Complete%2520Manga%2520Box%2520Set%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Claymore Complete Manga Box Set (Physical)</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DClaymore%2520Digital%2520Editions%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Claymore Digital Editions (Kindle)</a> |
 | :---------------- | :----------------------------------------------------------------------- | :----------------------------------------------------------------------- |
 | **Format**        | 27 VIZ Media paperbacks + exclusive mini art booklet in sturdy box       | Digital e-books, accessible via Kindle / Shonen Jump apps                |
 | **Acquisition**   | Major North American & global English bookstores; Amazon regional / JP imports | Instant download via Amazon Kindle Store (regional access)               |

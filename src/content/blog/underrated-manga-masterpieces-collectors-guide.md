@@ -70,8 +70,8 @@ To help collectors identify and acquire these special editions, here's a compari
 
 | Edition Type | Format &amp; Specs | Publisher | Author | Pricing | Availability |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Mushishi Collector's Edition (EN) | 4-Vol 2-in-1 Hardcover (Retranslated + Color) | Kodansha USA | Yuki Urushibara | Check retail listings | North American &amp; Global Bookstores |
-| Mushishi Aizouban (JP, Vols. 1–10) | 10-Vol A5 Softcover (French Flaps) | Kodansha (JP) | Yuki Urushibara | Check live listings | Amazon.co.jp, Rakuten Japan (via Proxy) |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DMushishi%2520Collector%2520s%2520Edition%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Mushishi Collector's Edition (EN)</a> | 4-Vol 2-in-1 Hardcover (Retranslated + Color) | Kodansha USA | Yuki Urushibara | Check retail listings | North American &amp; Global Bookstores |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DMushishi%2520Aizouban%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">Mushishi Aizouban (JP, Vols. 1–10)</a> | 10-Vol A5 Softcover (French Flaps) | Kodansha (JP) | Yuki Urushibara | Check live listings | Amazon.co.jp, Rakuten Japan (via Proxy) |
 | Digital E-Book Edition (EN) | Complete Digital Manga (Kindle / Kobo) | Kodansha USA | Yuki Urushibara | Check digital storefront | Kindle, Kobo, Major Digital Stores |
 
 ## Spotlight: Vinland Saga – An Epic of Humanity and Conflict

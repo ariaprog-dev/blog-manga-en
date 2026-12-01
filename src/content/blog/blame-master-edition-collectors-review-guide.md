@@ -110,7 +110,7 @@ For readers who prioritize convenience, portability, and instant access, Kodansh
 
 While digital versions cannot replicate the sheer scale of a 7" x 10" printed spread, they offer sharp high-resolution reproduction on modern tablets. Reading *BLAME!* on a large tablet still captures Nihei's dense architectural detail cleanly.
 
-| Feature | BLAME! Master Edition (Physical) | BLAME! Digital E-Book (Kindle) |
+| Feature | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DBLAME%2520Master%2520Edition%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">BLAME! Master Edition (Physical)</a> | <a href="https://af.moshimo.com/af/c/click?a_id=5787932&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DBLAME%2520Digital%2520E-Book%26language%3Den_US" target="_blank" rel="noopener noreferrer sponsored">BLAME! Digital E-Book (Kindle)</a> |
 | :--------------------- | :------------------------------------------------------------- | :------------------------------------------------------------- |
 | **Format** | Oversized Paperback Omnibuses (6 vols collecting 10 tankobon) | Digital E-Book (6 volumes matching Master Edition) |
 | **Key Features** | Large ~7" x 10" trim, bright paper, color inserts, refreshed translation | Instant access, portable, space-saving |
