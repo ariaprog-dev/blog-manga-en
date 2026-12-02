@@ -2,6 +2,7 @@
 title: 'Mushishi & Beyond: Collecting Underrated Manga Masterpieces'
 description: Explore overlooked manga masterpieces like Mushishi. Learn how to discover and collect these essential editions via Amazon.co.jp and Rakuten Japan.
 pubDate: '2026-08-28'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6353/9798888776353_1_3.jpg?_ex=600x600
 genre: Timeless Classics
 mediaType: comic

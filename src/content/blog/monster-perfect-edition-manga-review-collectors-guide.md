@@ -2,6 +2,7 @@
 title: 'Monster Perfect Edition Manga: Collector''s Guide & Review'
 description: Review of Naoki Urasawa's Monster Perfect Edition manga. Collector's guide to VIZ Media's print-only English paperbacks and Japanese editions.
 pubDate: '2026-09-30'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/3255/2000010853255.jpg?_ex=600x600
 genre: Mystery & Suspense
 mediaType: comic

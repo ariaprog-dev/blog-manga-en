@@ -2,6 +2,7 @@
 title: 'Pluto: Naoki Urasawa''s Sci-Fi Masterpiece – Collector''s Guide'
 description: Explore Naoki Urasawa's Pluto. This collector's guide compares premium English physical editions with convenient digital releases of the essential sci-fi mystery manga.
 pubDate: '2026-09-27'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4313/9784091874313_1_4.jpg?_ex=600x600
 genre: Mystery & Suspense
 mediaType: comic

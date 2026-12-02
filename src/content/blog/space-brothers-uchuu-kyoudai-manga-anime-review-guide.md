@@ -2,6 +2,7 @@
 title: 'Space Brothers: A Collector''s Guide to the Manga & Anime'
 description: Explore 'Space Brothers,' the acclaimed manga and anime following two brothers' journey to become astronauts, celebrated for its realism and emotional depth.
 pubDate: '2026-08-19'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mangazenkan/cabinet/syncip_0065/u-30_01.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

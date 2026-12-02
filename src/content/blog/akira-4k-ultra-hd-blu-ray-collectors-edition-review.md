@@ -2,6 +2,7 @@
 title: Akira 4K Ultra HD Blu-ray Collector's Edition Review
 description: Experience Katsuhiro Otomo’s Akira on 4K Ultra HD Blu-ray (BCQA-0009). Explore our collector analysis covering the 35mm master positive scan, DNR debate, 192kHz hypersonic audio, and playback requirements.
 pubDate: '2026-09-07'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/creacoshop/cabinet/13215782/13864221/imgrc0123001583.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 featured: true

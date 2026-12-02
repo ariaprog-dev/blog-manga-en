@@ -2,6 +2,7 @@
 title: 'Unearthing Gems: A Retro Anime Collector''s Essential Guide'
 description: Dive into the world of classic retro anime. This guide covers iconic titles, premium collector editions, and digital availability for international fans.
 pubDate: '2026-09-25'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/2r-shop/cabinet/img0315/rs-23198.jpg?_ex=600x600
 genre: Timeless Classics
 mediaType: anime

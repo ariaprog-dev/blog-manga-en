@@ -2,6 +2,7 @@
 title: 'Death Note All-in-One Edition: Is This Massive Manga Worth It?'
 description: Explore an in-depth review of the Death Note All-in-One Edition. Discover if this massive manga collection is the ultimate way to own the complete series.
 pubDate: '2026-08-29'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mangazenkan/cabinet/syncip_0015/sets-deathnote_01.jpg?_ex=600x600
 genre: Mystery & Suspense
 mediaType: comic

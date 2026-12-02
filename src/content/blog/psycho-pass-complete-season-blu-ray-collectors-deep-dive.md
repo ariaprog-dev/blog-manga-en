@@ -2,6 +2,7 @@
 title: 'Psycho-Pass Blu-ray: Collector''s Deep Dive into Dystopian Justice'
 description: Uncover the ultimate physical edition of Psycho-Pass. A deep dive for global collectors comparing Japanese Blu-ray quality vs. digital.
 pubDate: '2026-10-05'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0793/4988104120793.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: anime

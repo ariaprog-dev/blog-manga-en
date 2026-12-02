@@ -4,6 +4,7 @@ description: Dive into the world of Spy x Family manga! Discover why this hilari
   and heartwarming series about a fake family of spies, assassins, and psychics is
   capturing hearts worldwide.
 pubDate: '2026-08-21'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mangazenkan/cabinet/syncip_0040/imgrc0095891935.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic

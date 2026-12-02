@@ -2,6 +2,7 @@
 title: 'Steins;Gate Complete Series Blu-ray: Collector''s Guide'
 description: Explore the Steins;Gate Complete Series Blu-ray. This guide helps international collectors navigate editions, features, and purchasing options for the sci-fi anime masterpiece.
 pubDate: '2026-10-01'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3983/4935228173983.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: anime

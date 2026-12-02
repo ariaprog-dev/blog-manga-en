@@ -2,6 +2,7 @@
 title: 'Demon Slayer: Kimetsu No Yaiba Manga – Collector''s Edition Guide'
 description: 'Explore Demon Slayer: Kimetsu No Yaiba manga editions. Compare premium physical releases for display vs. official Kindle for instant reading.'
 pubDate: '2026-09-17'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3207/2100012333207.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic

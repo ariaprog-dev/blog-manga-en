@@ -2,6 +2,7 @@
 title: 'Parasyte Full Color Collection: Essential Collector''s Guide'
 description: Explore Kodansha USA's 8-volume Parasyte Full Color Collection hardcovers and full-color English Kindle editions, compared with Japanese editions.
 pubDate: '2026-10-12'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4758/2000001804758.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

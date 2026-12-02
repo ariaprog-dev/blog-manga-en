@@ -2,6 +2,7 @@
 title: 'Abara: Deluxe Edition — Tsutomu Nihei''s Monochrome Masterpiece'
 description: Explore Tsutomu Nihei's Abara Deluxe Edition hardcover. This review covers its art, story, and why this premium physical release is essential for collectors.
 pubDate: '2026-10-24'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/8929/2000016888929.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

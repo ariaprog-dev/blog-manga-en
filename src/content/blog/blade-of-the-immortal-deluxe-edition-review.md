@@ -2,6 +2,7 @@
 title: 'Blade of the Immortal Deluxe Edition: Collector''s Guide & Review'
 description: Explore the Blade of the Immortal Deluxe Edition, a premium collector's guide comparing oversized hardcovers to digital releases for international fans.
 pubDate: '2026-09-05'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3050/9781506733050_1_2.jpg?_ex=600x600
 genre: Timeless Classics
 mediaType: comic

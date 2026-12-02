@@ -2,6 +2,7 @@
 title: 'Goodnight Punpun: Collector''s Guide to Asano''s Masterpiece'
 description: Explore Inio Asano's Goodnight Punpun masterpiece. A factual collector's guide to VIZ Media's 7 print-only English omnibus paperbacks and Japanese imports.
 pubDate: '2026-09-15'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6205/9781421586205_1_2.jpg?_ex=600x600
 genre: Timeless Classics
 mediaType: comic

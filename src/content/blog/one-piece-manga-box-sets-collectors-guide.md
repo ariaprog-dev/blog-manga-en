@@ -2,6 +2,7 @@
 title: 'One Piece Manga Box Sets: Collector''s Guide to Oda''s Saga'
 description: Explore One Piece Manga Box Sets, comparing physical collector's editions with digital. Get essential international buying advice for this epic series.
 pubDate: '2026-10-16'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6301/9784088826301.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic

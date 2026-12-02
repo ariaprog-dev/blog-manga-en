@@ -2,6 +2,7 @@
 title: 'Ergo Proxy: A Philosophical Dive into Anime''s Dystopian Masterpiece'
 description: 'Dive into Ergo Proxy, a cyberpunk anime masterpiece exploring identity, existential philosophy, and Blu-ray collector editions.'
 pubDate: '2026-08-20'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2496/4988102702496.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: anime

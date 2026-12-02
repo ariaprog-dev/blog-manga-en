@@ -2,6 +2,7 @@
 title: 'Berserk Deluxe Edition Review: Is Dark Horse''s Hardcover Worth It?'
 description: Is the Berserk Deluxe Edition worth $50? Explore our in-depth review comparing Dark Horse’s 7x10 faux-leather omnibus against standard paperbacks, gutter loss, print quality, and shelf durability.
 pubDate: '2026-08-19'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1980/9781506711980_1_3.jpg?_ex=600x600
 genre: Timeless Classics
 featured: true

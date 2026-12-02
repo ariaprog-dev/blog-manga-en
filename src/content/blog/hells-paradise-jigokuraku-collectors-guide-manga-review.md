@@ -2,6 +2,7 @@
 title: 'Hell''s Paradise: Jigokuraku – Complete Manga & Box Set Guide'
 description: 'Dive into Hell''s Paradise: Jigokuraku. A collector''s review of the manga''s art, story, Complete Box Set, and digital Kindle editions.'
 pubDate: '2026-10-15'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4020/2100012404020.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

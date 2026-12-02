@@ -2,6 +2,7 @@
 title: 'Kagurabachi Volume 1: Collector''s Guide to the Dark Shonen Hit'
 description: Dive into Kagurabachi Volume 1! Explore physical Japanese and English editions, Kindle availability, and international buying advice for collectors.
 pubDate: '2026-10-20'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4524/2100015174524.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic

@@ -2,6 +2,7 @@
 title: 'Unraveling the Wired: A Collector''s Guide to Serial Experiments Lain'
 description: Dive deep into Serial Experiments Lain. This guide reviews physical Blu-ray editions vs. digital streams for global collectors.
 pubDate: '2026-09-23'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1267/4988102351267_1_2.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: anime

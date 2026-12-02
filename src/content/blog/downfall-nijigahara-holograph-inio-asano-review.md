@@ -2,6 +2,7 @@
 title: 'Inio Asano: Downfall & Nijigahara Holograph Collector''s Guide'
 description: An in-depth collector's guide to Inio Asano's Downfall and Nijigahara Holograph, comparing physical editions and digital releases.
 pubDate: '2026-10-22'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7459/9784091897459_1_5.jpg?_ex=600x600
 genre: Mystery & Suspense
 mediaType: comic

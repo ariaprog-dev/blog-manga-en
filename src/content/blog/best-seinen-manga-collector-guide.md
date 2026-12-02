@@ -2,6 +2,7 @@
 title: 'Vinland Saga & Seinen Manga: A Collector''s Guide to Masterpieces'
 description: Dive into the world of essential seinen manga. Explore premium collector editions, digital convenience, and international buying advice.
 pubDate: '2026-09-24'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9781/9781646519781_1_2.jpg?_ex=600x600
 genre: Timeless Classics
 mediaType: comic

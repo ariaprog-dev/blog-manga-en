@@ -4,6 +4,7 @@ description: 'Complete collector review of the Chainsaw Man Manga Box Set (Part 
   Volumes 1-11). Deep dive into Tatsuki Fujimoto’s cinematic storytelling, print quality,
   exclusive double-sided poster, edition comparison, and reading roadmap.'
 pubDate: '2026-08-20'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mangazenkan/cabinet/syncip_0023/m8880440871_01.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic

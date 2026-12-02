@@ -2,6 +2,7 @@
 title: 'Jujutsu Kaisen Manga: Collector''s Guide to Editions & Buying'
 description: A comprehensive guide to collecting Jujutsu Kaisen manga, comparing physical volumes, box sets, and digital editions for international fans.
 pubDate: '2026-09-09'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mck-shop/cabinet/comic/2025/9784088843780-05.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic

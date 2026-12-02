@@ -2,6 +2,7 @@
 title: 'Nausicaä of the Valley of the Wind Deluxe Edition: Manga Review'
 description: Explore the Nausicaä of the Valley of the Wind Deluxe editions. Compare VIZ Media's print-only English hardcover box set with Tokuma's Japanese A4 collector edition.
 pubDate: '2026-09-28'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/booxstore/cabinet/00493/bk4198699011.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

@@ -2,6 +2,7 @@
 title: 'Unleash Your Inner Egoist: Diving Deep into the Blue Lock Manga Series'
 description: 'Discover why Blue Lock is redefining sports manga with its intense focus on ego, competition, and collector-worthy Japanese and English editions.'
 pubDate: '2026-08-20'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mangazenkan/cabinet/syncip_0054/imgrc0095852671.jpg?_ex=600x600
 genre: Action & Shonen
 mediaType: comic

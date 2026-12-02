@@ -2,6 +2,7 @@
 title: 'Attack on Titan Manga Box Sets: Collector''s Review & Value'
 description: Looking to collect Hajime Isayama’s masterpiece? Read our comprehensive review of the Attack on Titan Manga Box Sets covering exclusive short story booklets, posters, pricing, and season breakdowns.
 pubDate: '2026-08-23'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5054/2100012825054.jpg?_ex=600x600
 genre: Action & Shonen
 featured: true

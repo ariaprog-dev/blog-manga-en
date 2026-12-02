@@ -2,6 +2,7 @@
 title: 'Delicious in Dungeon: The Ultimate Collector''s Guide'
 description: Explore the unique fantasy world of Delicious in Dungeon. This collector's guide and review details why Ryoko Kui's monster-cooking manga is a must-have for any collection.
 pubDate: '2026-08-27'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1535/9784047301535_1_13.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

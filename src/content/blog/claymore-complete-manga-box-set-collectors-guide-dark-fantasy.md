@@ -2,6 +2,7 @@
 title: 'Claymore Complete Manga Box Set: A Dark Fantasy Collector''s Guide'
 description: Explore the bleak world of Claymore with this in-depth guide to the complete manga box set, comparing physical editions to digital.
 pubDate: '2026-10-10'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2547/2000001832547.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

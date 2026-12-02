@@ -2,6 +2,7 @@
 title: 'Dorohedoro Manga: The Complete Collector''s Guide'
 description: Explore Dorohedoro! An essential collector's guide to Q Hayashida's unique dark fantasy manga, comparing English physical, Japanese import, and digital editions.
 pubDate: '2026-09-22'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mangazenkan/cabinet/syncip_0007/to-25_01.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic

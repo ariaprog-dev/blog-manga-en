@@ -2,6 +2,7 @@
 title: 'Vinland Saga Deluxe Hardcover: Collector''s Review & Buying Guide'
 description: An in-depth guide to the Vinland Saga Deluxe Hardcovers. Explore its art, story, and compare physical editions vs. digital Kindle.
 pubDate: '2026-10-17'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mck-shop/cabinet/comic/2025/9784065394137.jpg?_ex=600x600
 genre: Timeless Classics
 mediaType: comic

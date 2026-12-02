@@ -2,6 +2,7 @@
 title: 'BLAME! Master Edition: Nihei''s Sci-Fi Epic for Collectors'
 description: An in-depth review of BLAME! Master Edition. Explore Tsutomu Nihei's sci-fi epic, comparing oversized paperback omnibuses to instant Kindle access for global collectors.
 pubDate: '2026-09-16'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/2153/2000003002153.jpg?_ex=600x600
 genre: Sci-Fi & Fantasy
 mediaType: comic
