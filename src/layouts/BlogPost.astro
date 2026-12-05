@@ -1523,6 +1523,11 @@ const relatedPosts = Array.from(
 					font-size: 0.84rem;
 				}
 			}
+			@media (max-width: 640px) {
+				:global(.affiliate-slim-links div[style*="grid-template-columns"] > a:last-child:nth-child(odd)) {
+					grid-column: 1 / -1;
+				}
+			}
 
 			/* Contextual Collector Guide Box */
 			.contextual-guide-box {
